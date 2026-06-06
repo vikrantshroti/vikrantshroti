@@ -1,5 +1,9 @@
 # Hi there, I'm Vikrant Shroti 👋
 
+<p align="left">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=vikrantshroti.vikrantshroti" alt="Visitor Count" />
+</p>
+
 ### 🚀 About Me
 I am an **Anthropic Certified Agentic AI & Workflow Specialist** and **Full-Stack Developer** dedicated to building intelligent, scalable applications that bridge web, mobile, and AI. With over 10 years of experience, I've scaled platforms for global brands like Vogue and Wired, serving over 550M+ monthly visitors.
 
@@ -7,10 +11,15 @@ I am an **Anthropic Certified Agentic AI & Workflow Specialist** and **Full-Stac
 - 🌱 I’m currently learning **Advanced AI Agent workflows and LLM orchestration**
 - 👯 I’m looking to collaborate on **High-scale system architectures and AI integration**
 - 💬 Ask me about **React, Node.js, AWS, Mobile Apps, and Scrum**
-- 📫 How to reach me: **vikrantshroti@gmail.com**
 - 🤝 I’m open to: **Mentorship and technical speaking opportunities**
 - 🎯 Current Focus: **Optimizing developer workflows using AI-native tools**
 - ⚡ Trivia: **I've helped scale systems from zero to serving hundreds of millions of users!**
+
+### 📊 By The Numbers
+- 👥 **550M+** monthly visitors served across global brands (Vogue, Wired, GQ)
+- 🌐 **37** brands & **26** languages supported on monolithic architectures
+- 📱 **1.5M+** cumulative installs across Android & iOS apps
+- 💼 **10+** years of engineering experience
 
 ---
 
