@@ -45,6 +45,18 @@ I am an **Anthropic Certified Agentic AI & Workflow Specialist** and **Full-Stac
   <img src="https://img.shields.io/badge/Anthropic-7541E2?style=for-the-badge&logo=anthropic&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCode-000000?style=for-the-badge&logo=opencode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude%20Code-D9D9D9?style=for-the-badge&logo=anthropic&logoColor=black" />
+  <img src="https://img.shields.io/badge/Hermes-000000?style=for-the-badge&logo=none&logoColor=white" />
+</p>
+
+**AI Code Assistants:**
+<p>
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=none&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windsurf-000000?style=for-the-badge&logo=none&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cline-000000?style=for-the-badge&logo=none&logoColor=white" />
+  <img src="https://img.shields.io/badge/Aide-000000?style=for-the-badge&logo=none&logoColor=white" />
 </p>
 
 **Tools & Platforms:**
